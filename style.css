@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+body {
+    background: linear-gradient(135deg, #E0FFFA, #f0f9ff);
+    font-family: 'Space Grotesk', sans-serif;
+    color: #2D2D2D;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 24px;
+    letter-spacing: 0.05em;
+}
+
+input {
+    padding: 11px 16px;
+    margin: 5px;
+    border-radius: 10px;
+    border: 1.5px solid #b2e8e2;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    background: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    width: 220px;
+}
+input:focus {
+    border-color: #5ecec6;
+    box-shadow: 0 0 0 3px rgba(94,206,198,0.15);
+}
+
+button {
+    padding: 11px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    border: none;
+    background: #5ecec6;
+    color: #fff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+button:hover { background: #3dbdb4; transform: translateY(-1px); }
+button:active { transform: translateY(0); }
+
+#weatherResult {
+    margin-top: 24px;
+    background: rgba(148, 217, 211, 0.45);
+    backdrop-filter: blur(6px);
+    padding: 20px 24px;
+    border-radius: 16px;
+    border: 1px solid rgba(148,217,211,0.6);
+    text-align: center;
+    width: 280px;
+    box-shadow: 0 4px 16px rgba(94,206,198,0.12);
+}
+#weatherResult h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+#weatherResult p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+    input, button { padding: 12px 20px; font-size: 1rem; }
+    #weatherResult { width: 320px; padding: 22px; }
+}
+
+@media (min-width: 1024px) {
+    h1 { font-size: 2.5rem; }
+    #weatherResult { width: 360px; padding: 26px; }
+}
